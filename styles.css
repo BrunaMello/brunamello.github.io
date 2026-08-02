@@ -232,7 +232,15 @@ h1, h2, h3 {
 :root[data-theme='light'] .icon--sun { display: none; }
 :root[data-theme='light'] .icon--moon { display: block; }
 
-.menu-btn { display: none; flex-direction: column; gap: 4px; }
+/* vira flex-column, então o place-items do .icon-btn deixa de centralizar
+   no eixo vertical: precisa de justify-content explícito */
+.menu-btn {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
 .menu-btn span {
   width: 16px;
   height: 1.8px;
