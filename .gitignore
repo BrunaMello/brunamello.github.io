@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows / Linux
+Thumbs.db
+Desktop.ini
+*~
+
+# Editores e IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+
+# Node (caso um dia entre alguma ferramenta de build)
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Python (o build do CV usa scripts pontuais)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Rascunhos e saidas temporarias
+*.log
+*.tmp
+scratch/
+
+# ATENCAO: docs/Bruna-Mello-CV.pdf e PUBLICADO pelo site e precisa
+# estar versionado. Nao adicione docs/ nem *.pdf aqui.

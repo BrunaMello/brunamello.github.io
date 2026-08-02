@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Bruna Mello - CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================================================
+       CV source. Regenerate the PDF with:  cd cv && ./build.sh
+
+       ATS RULES - do not break these, the file is sent to job
+       boards whose parsers are unforgiving:
+         1. SINGLE COLUMN only. A sidebar makes many parsers read
+            straight across the page and interleave the two
+            columns into nonsense.
+         2. No tables, text boxes, images or icons. Real text only.
+         3. Standard section headings (Summary / Skills /
+            Professional Experience / Education / Certifications).
+         4. One job = title line, then "Company | Location", then
+            dates, then bullets. Parsers look for that shape.
+         5. No content in page headers or footers.
+         6. No hyphens:auto - soft hyphens end up inside the
+            extracted words.
+
+       Target: ONE A4 page. If content spills over, cut bullets
+       first, then lower --fs by 0.2pt at a time.
+       ========================================================= */
+
+    @page {
+      size: A4;
+      margin: 10mm 12mm 8mm;
+    }
+
+    :root {
+      --fs: 7.8pt;
+      --ink: #111827;
+      --muted: #374151;
+      --faint: #6b7280;
+      --accent: #1d4ed8;
+      --rule: #d1d5db;
+    }
+
+    * { box-sizing: border-box; margin: 0; }
+
+    body {
+      font-family: 'Inter', Arial, Helvetica, sans-serif;
+      font-size: var(--fs);
+      line-height: 1.33;
+      color: var(--ink);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ---------- header ---------- */
+    .head { text-align: center; }
+
+    .name {
+      font-size: 19pt;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .role { font-size: 9.6pt; font-weight: 600; color: var(--accent); margin-top: 1px; }
+
+    .contact { margin-top: 3px; font-size: 7.8pt; color: var(--muted); }
+    .contact b { font-weight: 500; color: var(--ink); }
+    /* linha de elegibilidade: menor, para caber sem quebrar */
+    .contact--eligibility { font-size: 7.3pt; }
+
+    /* mesma régua fina das seções, para o cabeçalho não destoar */
+    hr {
+      border: 0;
+      border-top: 1px solid var(--rule);
+      margin: 7px 0 8px;
+    }
+
+    /* ---------- sections ---------- */
+    section { margin-bottom: 6px; }
+    section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      padding-bottom: 2px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 5px;
+    }
+
+    p.summary { color: var(--muted); }
+
+    /* ---------- skills ---------- */
+    .skill { color: var(--muted); margin-bottom: 1.5px; }
+    .skill b { color: var(--ink); font-weight: 600; }
+
+    /* ---------- experience ---------- */
+    .job { margin-bottom: 5px; }
+    .job:last-child { margin-bottom: 0; }
+
+    .job-title { font-size: 9pt; font-weight: 700; }
+
+    .job-meta { color: var(--faint); font-variant-numeric: tabular-nums; }
+    .job-meta b { color: var(--accent); font-weight: 600; }
+
+    ul { margin: 2px 0 0; padding-left: 12px; }
+    li { color: var(--muted); margin-bottom: 0.5px; }
+
+    /* ---------- one-line rows ---------- */
+    .row { color: var(--muted); margin-bottom: 2px; }
+    .row b { color: var(--ink); font-weight: 600; }
+    .row .d { color: var(--faint); font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+
+<body>
+
+  <div class="head">
+    <h1 class="name">Bruna Mello</h1>
+    <p class="role">Full Stack Software Developer</p>
+    <p class="contact">
+      <b>+353 83 088 6348</b> &nbsp;|&nbsp; <b>brunacrespomello@gmail.com</b> &nbsp;|&nbsp;
+      linkedin.com/in/brunacrespomello &nbsp;|&nbsp; github.com/BrunaMello
+    </p>
+    <p class="contact contact--eligibility">
+      <b>Portuguese citizen with full EU and EEA work authorisation</b>, no employer sponsorship needed
+      &nbsp;|&nbsp; <b>Open to relocation across Europe and remote work</b>
+    </p>
+  </div>
+
+  <hr>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      Software Developer and Research Assistant with an MSc in Information Technology, specialising in backend and
+      full-stack development, API design and system architecture with Python, FastAPI and Django. I design and build
+      scalable systems: RESTful APIs, microservices and multi-tenant architectures, and data-driven web applications
+      with real-time data processing and machine learning pipelines. Comfortable across the stack, from database design
+      and containerised, cloud-based deployment to React dashboards and native mobile apps. A background in
+      physiotherapy alongside computer science makes me particularly effective in digital health and other domains
+      where the software has to fit how practitioners actually work.
+    </p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <p class="skill"><b>Backend:</b> Python, FastAPI, Django, Java, Spring, REST and RESTful API design,
+      OpenAPI/Swagger, microservices, asynchronous programming, SQLAlchemy ORM, JWT authentication and authorisation,
+      multi-tenancy, Alembic</p>
+    <p class="skill"><b>Frontend:</b> React, JavaScript, TypeScript, Material-UI, HTML, CSS, Chart.js</p>
+    <p class="skill"><b>Mobile:</b> Native and cross-platform apps for both iOS and Android (Swift, React Native,
+      Expo, Flutter, Dart)</p>
+    <p class="skill"><b>Data and AI:</b> SQL, PostgreSQL, SQLite, NoSQL, Firebase, database design, data modelling, data
+      pipelines, Pandas, LangChain, Pydantic-AI, LLM agents, machine learning integration</p>
+    <p class="skill"><b>Architecture:</b> System design, software architecture, clean architecture, SOLID principles,
+      design patterns, scalability, performance optimisation</p>
+    <p class="skill"><b>Testing and delivery:</b> Unit, integration and end-to-end testing with pytest and Playwright,
+      Agile and Scrum, technical documentation</p>
+    <p class="skill"><b>Cloud and tooling:</b> AWS, Google Cloud (GCP), Docker, Linux, Git version control, CI/CD with
+      GitHub Actions</p>
+  </section>
+
+  <section>
+    <h2>Professional Experience</h2>
+
+    <div class="job">
+      <p class="job-title">Freelance Full-Stack Software Developer</p>
+      <p class="job-meta"><b>Self-employed</b> | Remote | January 2018 - Present</p>
+      <ul>
+        <li>Build back-end systems, APIs and automations in Python, focused on performance, security and scalability,
+          plus React web interfaces and mobile applications for iOS and Android.</li>
+        <li>Take projects from initial idea to launch: new builds, improvements to existing products, and new features.
+        </li>
+        <li>Deliver for clients outside the technology sector, including construction, real estate, parking, towing and
+          private security, translating existing business processes into working software.</li>
+        <li>Build WhatsApp customer-service bots that answer common questions, qualify leads and route contacts to the
+          right team.</li>
+        <li>Work closely with clients to fit each solution to their goals, timeline and budget, and write clean,
+          maintainable code built to last.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Software Developer and Research Assistant</p>
+      <p class="job-meta"><b>Trinity College Dublin</b> | Dublin, Ireland | February 2025 - July 2026</p>
+      <ul>
+        <li>Contributed to the Andante Project, a digital health platform that uses the motivational power of music to
+          increase walking activity and reduce fall risk in older adults.</li>
+        <li>Worked at the intersection of software engineering and research, building cross-platform experiences in
+          Swift, React and Python.</li>
+        <li>Turned research insights into functional applications and integrated real-time data flows bridging clinical
+          research and patient-centred technology.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">IT Support Specialist</p>
+      <p class="job-meta"><b>Erin School of English</b> | Dublin, Ireland | June 2023 - September 2024</p>
+      <ul>
+        <li>Supported internal and external users, resolved hardware, software and network issues, and managed user
+          accounts, permissions and company equipment.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Data Analyst</p>
+      <p class="job-meta"><b>Abraasuamente Ltda</b> | Indaiatuba, Brazil | 2016 - 2018</p>
+      <ul>
+        <li>Analysed large datasets to inform business decisions, built and maintained databases and analytics tooling,
+          and presented insights to stakeholders through dashboards and reports, working with cross-functional teams to
+          define requirements and ensure data quality.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Earlier roles</p>
+      <ul>
+        <li>Sports Physical Therapist, Clube Desportivo dos Olivais e Moscavide, Lisbon, Portugal, 2018 - 2020.</li>
+        <li>Chief Executive Officer, Mineirinho Motos, Indaiatuba, Brazil, 2009 - 2018.</li>
+        <li>Teacher, Governo do Estado de Sao Paulo, Brazil, 2011 - 2016.</li>
+        <li>Technical Support Specialist, NRE Informatica, Brazil, 2005 - 2010.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p class="row"><b>Master of Science in Information Technology</b>, University of the People <span class="d">|
+        October 2024 - June 2026</span></p>
+    <p class="row"><b>Bachelor of Science in Computer Science</b>, University of the People <span class="d">|
+        September 2018 - January 2023</span></p>
+    <p class="row"><b>Postgraduate Diploma, Computer Forensics and Digital Expertise</b>, Kroton <span class="d">|
+        January 2024 - July 2024</span></p>
+    <p class="row"><b>Postgraduate Diploma, Mobile Application Development</b>, Kroton <span class="d">|
+        June 2023 - December 2023</span></p>
+    <p class="row"><b>MBA, Cybersecurity and Cybercrimes</b>, Kroton <span class="d">| July 2023 - December 2023</span>
+    </p>
+    <p class="row"><b>Postgraduate Diploma, Databases, Data Modelling and Administration</b>, Claretiano
+      <span class="d">| January 2020 - December 2020</span></p>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p class="row">Portuguese (native), English (professional working proficiency)</p>
+  </section>
+
+</body>
+
+</html>

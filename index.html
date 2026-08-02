@@ -1,302 +1,789 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Bruna Mello</title>
-    <!--    Css -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-    <link rel="stylesheet" href="cssfile.css">
+<html lang="pt-BR" data-theme="dark">
 
-    <!--    Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Bruna Mello · Engenheira de Software | APIs, Bots e Plataformas</title>
+  <meta name="description"
+    content="Desenvolvo software sob medida: APIs, automações, bots, apps mobile e plataformas completas. Python/FastAPI, Django, React, Swift e IA aplicada.">
+  <meta name="author" content="Bruna Mello">
+  <link rel="canonical" href="https://brunamello.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brunamello.github.io/">
+  <meta property="og:title" content="Bruna Mello · Engenheira de Software">
+  <meta property="og:description"
+    content="Software sob medida, do primeiro endpoint à plataforma completa. APIs, automações, bots, apps e IA aplicada.">
+  <meta property="og:image" content="https://brunamello.github.io/img/profile.png">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#0b0f19">
+  <link rel="icon" href="img/logo.png">
+  <link rel="apple-touch-icon" href="img/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Bruna Mello",
+  "url": "https://brunamello.github.io/",
+  "jobTitle": "Software Engineer",
+  "email": "mailto:brunacrespomello@gmail.com",
+  "sameAs": [
+    "https://github.com/BrunaMello",
+    "https://www.linkedin.com/in/brunacrespomello/"
+  ],
+  "knowsAbout": ["Python","FastAPI","Django","React","Swift","PostgreSQL","Docker","LLM Agents"]
+}
+</script>
 </head>
 
 <body>
 
-<!--Header Section -->
-<header class="header">
-    <div class="header__content">
-        <div class="header__logo-container">
-            <div class="header__logo-img-cont">
-                <img src="img/profile.png" alt="Bruna Mello Logo Image" class="header__logo-img">
-            </div>
-            <span class="header__logo-sub">Bruna Mello</span>
+  <a class="skip-link" href="#main" data-pt="Pular para o conteúdo" data-en="Skip to content" data-es="Saltar al contenido">Pular para o conteúdo</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#top">
+        <img class="brand__photo" src="img/profile.png" alt="" width="34" height="34">
+        <span class="brand__name">Bruna Mello</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a class="nav__link" href="#services" data-pt="Serviços" data-en="Services" data-es="Servicios">Serviços</a>
+        <a class="nav__link" href="#process" data-pt="Como trabalho" data-en="Process" data-es="Cómo trabajo">Como trabalho</a>
+        <a class="nav__link" href="#work" data-pt="Projetos" data-en="Work" data-es="Proyectos">Projetos</a>
+        <a class="nav__link" href="#about" data-pt="Sobre" data-en="About" data-es="Sobre mí">Sobre</a>
+        <a class="nav__link" href="#contact" data-pt="Contato" data-en="Contact" data-es="Contacto">Contato</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang__btn" data-lang="es" aria-pressed="false">ES</button>
         </div>
-        <div class="header__main">
-            <ul class="header__links">
-                <li class="header__link-wrapper">
-                    <a href="./" class="header__link">Home</a>
-                </li>
-                <li class="header__link-wrapper">
-                    <a href="./#about" class="header__link">About</a>
-                </li>
-                <li class="header__link-wrapper">
-                    <a href="./#projects" class="header__link">Projects</a>
-                </li>
-                <li class="header__link-wrapper">
-                    <a href="./#contact" class="header__link">Contact</a>
-                </li>
-            </ul>
-            <div class="header__main-ham-menu-cont">
-                <img src="img/ham-menu.svg" alt="hamburger menu" class="header__main-ham-menu">
-                <img src="img/ham-menu-close.svg" alt="hamburger menu close" class="header__main-ham-menu-close d-none">
-            </div>
-        </div>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Alternar tema">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" /></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" /></svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"
+          aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
-    <div class="header__sm-menu">
-        <div class="header__sm-menu-content">
-            <ul class="header__sm-menu-links">
-                <li class="header__sm-menu-link">
-                    <a href="./"> Home </a>
-                </li>
+  </header>
 
-                <li class="header__sm-menu-link">
-                    <a href="./#about"> About </a>
-                </li>
+  <main id="main">
 
-                <li class="header__sm-menu-link">
-                    <a href="./#projects"> Projects </a>
-                </li>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
 
-                <li class="header__sm-menu-link">
-                    <a href="./#contact"> Contact </a>
-                </li>
-            </ul>
+      <div class="wrap hero__inner">
+        <p class="pill reveal">
+          <span class="pill__dot"></span>
+          <span data-pt="Disponível para novos projetos" data-en="Available for new projects" data-es="Disponible para nuevos proyectos">Disponível para novos
+            projetos</span>
+        </p>
+
+        <h1 class="hero__title reveal"
+          data-pt-html="Software sob medida,<br>do primeiro <em>endpoint</em><br>à <span class='grad'>plataforma completa</span>."
+          data-en-html="Custom software,<br>from the first <em>endpoint</em><br>to the <span class='grad'>full platform</span>." data-es-html="Software a medida,<br>desde el primer <em>endpoint</em><br>hasta la <span class='grad'>plataforma completa</span>.">
+        </h1>
+
+        <p class="hero__lead reveal"
+          data-pt="Engenheira de software focada em APIs, automações, bots e aplicativos. E em sistemas inteiros quando o projeto pede: backend, painel web, app mobile e deploy."
+          data-en="A software engineer focused on APIs, automations, bots and apps. And on entire systems when the project calls for it: backend, web dashboard, mobile app and deployment." data-es="Ingeniera de software enfocada en APIs, automatizaciones, bots y aplicaciones. Y en sistemas completos cuando el proyecto lo pide: backend, panel web, app móvil y despliegue.">
+        </p>
+
+        <div class="hero__cta reveal">
+          <a class="btn btn--primary" href="mailto:brunacrespomello@gmail.com" data-whatsapp>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" /><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" /></svg>
+            <span data-pt="Falar no WhatsApp" data-en="Chat on WhatsApp" data-es="Hablar por WhatsApp">Falar no WhatsApp</span>
+          </a>
+          <a class="btn btn--ghost" href="#work">
+            <span data-pt="Ver projetos" data-en="See my work" data-es="Ver proyectos">Ver projetos</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg>
+          </a>
         </div>
-    </div>
-</header>
 
-<!--Social Section-->
-<section class="home-hero">
-    <div class="home-hero__content">
-        <h1 class="heading-primary">Hey, I'm Bruna Mello</h1>
-        <div class="home-hero__info">
-            <p class="text-primary">
-                A Mobile Developer focused Web Developer building the Frontend of Websites
-                and Web Applications that leads to the success of the overall
-                product
+        <ul class="stack-strip reveal" aria-label="Stack">
+          <li>Python</li>
+          <li>FastAPI</li>
+          <li>Django</li>
+          <li>Java · Spring</li>
+          <li>React</li>
+          <li>TypeScript</li>
+          <li>Swift</li>
+          <li>React Native</li>
+          <li>PostgreSQL</li>
+          <li>Docker</li>
+          <li>LLM · Agentes</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-pt="Serviços" data-en="Services" data-es="Servicios">Serviços</p>
+          <h2 class="section__title" data-pt="O que eu construo para você" data-en="What I build for you" data-es="Lo que construyo para ti">O que eu
+            construo para você</h2>
+          <p class="section__sub"
+            data-pt="Do script que economiza uma tarde por semana ao sistema que a empresa inteira usa. Escolha o tamanho: o cuidado é o mesmo."
+            data-en="From the script that saves you an afternoon a week to the system your whole company runs on. Pick the size: the care is the same." data-es="Desde el script que te ahorra una tarde por semana hasta el sistema que usa toda la empresa. Elige el tamaño: el cuidado es el mismo.">
+          </p>
+        </header>
+
+        <div class="grid grid--services">
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2" /><path d="M3 15a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -2" /><path d="M7 8l0 .01" /><path d="M7 16l0 .01" /><path d="M11 8h6" /><path d="M11 16h6" /></svg>
+            </div>
+            <h3 class="card__title" data-pt="APIs &amp; Backends" data-en="APIs &amp; Backends" data-es="APIs &amp; Backends">APIs &amp; Backends</h3>
+            <p class="card__text"
+              data-pt="APIs REST em FastAPI, Django ou Java/Spring: autenticação JWT, papéis e permissões, multi-tenancy, PostgreSQL, migrações versionadas e Docker."
+              data-en="REST APIs in FastAPI, Django or Java/Spring: JWT auth, roles and permissions, multi-tenancy, PostgreSQL, versioned migrations and Docker." data-es="APIs REST en FastAPI, Django o Java/Spring: autenticación JWT, roles y permisos, multi-tenancy, PostgreSQL, migraciones versionadas y Docker.">
             </p>
+            <ul class="card__list">
+              <li data-pt="API para o app ou site que você já tem"
+                data-en="An API for the app or site you already have" data-es="API para la app o el sitio que ya tienes"></li>
+              <li data-pt="Modelagem de banco e migrações" data-en="Database modeling and migrations" data-es="Modelado de base de datos y migraciones"></li>
+              <li data-pt="Login, permissões e contas por cliente" data-en="Login, permissions and per-client accounts" data-es="Login, permisos y cuentas por cliente">
+              </li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -4" /><path d="M12 2v2" /><path d="M9 12v9" /><path d="M15 12v9" /><path d="M5 16l4 -2" /><path d="M15 14l4 2" /><path d="M9 18h6" /><path d="M10 8v.01" /><path d="M14 8v.01" /></svg>
+            </div>
+            <h3 class="card__title" data-pt="Automações, Bots &amp; Integrações"
+              data-en="Automations, Bots &amp; Integrations" data-es="Automatizaciones, Bots &amp; Integraciones">Automações, Bots &amp; Integrações</h3>
+            <p class="card__text"
+              data-pt="Tudo que é repetitivo pode virar código: conversa entre sistemas, robôs de notificação, tratamento de planilhas e arquivos, rotinas agendadas."
+              data-en="Anything repetitive can become code: systems talking to each other, notification bots, spreadsheet and file processing, scheduled routines." data-es="Todo lo repetitivo puede volverse código: sistemas hablando entre sí, robots de notificación, procesamiento de planillas y archivos, rutinas programadas.">
+            </p>
+            <ul class="card__list">
+              <li data-pt="Alertas por WhatsApp, e-mail ou Telegram" data-en="Alerts via WhatsApp, email or Telegram" data-es="Alertas por WhatsApp, correo o Telegram">
+              </li>
+              <li data-pt="Integração com APIs de terceiros" data-en="Third-party API integrations" data-es="Integración con APIs de terceros"></li>
+              <li data-pt="Scripts e ferramentas internas de uso diário"
+                data-en="Scripts and internal tools for daily use" data-es="Scripts y herramientas internas de uso diario"></li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2m0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2m-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6" /></svg>
+            </div>
+            <h3 class="card__title" data-pt="IA aplicada" data-en="Applied AI" data-es="IA aplicada">IA aplicada</h3>
+            <p class="card__text"
+              data-pt="Agentes e assistentes com LLMs, usando o modelo que fizer mais sentido para o caso: responder sobre os seus documentos, classificar e rotear atendimento, gerar análises."
+              data-en="LLM agents and assistants, on whichever model best fits the case: answering from your own documents, classifying and routing support, generating analysis." data-es="Agentes y asistentes con LLMs, usando el modelo que mejor encaje en cada caso: responder sobre tus documentos, clasificar y derivar la atención, generar análisis.">
+            </p>
+            <ul class="card__list">
+              <li data-pt="Assistente treinado nos seus dados" data-en="An assistant grounded in your own data" data-es="Asistente entrenado con tus propios datos"></li>
+              <li data-pt="Triagem automática de mensagens" data-en="Automatic message triage" data-es="Triaje automático de mensajes"></li>
+              <li data-pt="Agentes com ferramentas e busca" data-en="Agents with tools and search" data-es="Agentes con herramientas y búsqueda"></li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14" /><path d="M11 4h2" /><path d="M12 17v.01" /></svg>
+            </div>
+            <h3 class="card__title" data-pt="Apps &amp; Plataformas completas" data-en="Apps &amp; Full platforms" data-es="Apps &amp; Plataformas completas">Apps
+              &amp; Plataformas completas</h3>
+            <p class="card__text"
+              data-pt="iOS nativo (Swift/SwiftUI), multiplataforma (React Native, Flutter) e painéis web em React, ligados ao backend, do primeiro rascunho ao deploy."
+              data-en="Native iOS (Swift/SwiftUI), cross-platform (React Native, Flutter) and React web dashboards, wired to the backend, from first sketch to deployment." data-es="iOS nativo (Swift/SwiftUI), multiplataforma (React Native, Flutter) y paneles web en React, conectados al backend, del primer boceto al despliegue.">
+            </p>
+            <ul class="card__list">
+              <li data-pt="MVP para validar a ideia rápido" data-en="An MVP to validate the idea fast" data-es="MVP para validar la idea rápido"></li>
+              <li data-pt="Painel administrativo com métricas" data-en="Admin dashboard with metrics" data-es="Panel administrativo con métricas"></li>
+              <li data-pt="Backend + web + mobile no mesmo projeto" data-en="Backend + web + mobile in one project" data-es="Backend + web + móvil en el mismo proyecto">
+              </li>
+            </ul>
+          </article>
+
         </div>
-        <div class="home-hero__cta">
-            <a href="./#projects" class="btn btn--bg">Projects</a>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section section--alt" id="process">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-pt="Como trabalho" data-en="Process" data-es="Cómo trabajo">Como trabalho</p>
+          <h2 class="section__title" data-pt="Sem surpresa no meio do caminho" data-en="No surprises halfway through" data-es="Sin sorpresas a mitad de camino">
+            Sem surpresa no meio do caminho</h2>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3 class="step__title" data-pt="Conversa e escopo" data-en="Talk &amp; scope" data-es="Conversación y alcance">Conversa e escopo</h3>
+            <p class="step__text"
+              data-pt="Entendo o problema antes de falar de tecnologia e proponho o menor recorte que já resolve alguma coisa de verdade."
+              data-en="I understand the problem before talking tech, then propose the smallest slice that already solves something real." data-es="Entiendo el problema antes de hablar de tecnología y propongo el recorte más pequeño que ya resuelve algo de verdad.">
+            </p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3 class="step__title" data-pt="Proposta fechada" data-en="Fixed proposal" data-es="Propuesta cerrada">Proposta fechada</h3>
+            <p class="step__text"
+              data-pt="Escopo, prazo e preço definidos por escrito antes de começar. Você sabe exatamente o que recebe e quando."
+              data-en="Scope, timeline and price agreed in writing before we start. You know exactly what you get and when." data-es="Alcance, plazo y precio definidos por escrito antes de empezar. Sabes exactamente qué recibes y cuándo.">
+            </p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3 class="step__title" data-pt="Entregas em ciclos" data-en="Delivery in cycles" data-es="Entregas por ciclos">Entregas em ciclos</h3>
+            <p class="step__text"
+              data-pt="Você vê o que está sendo construído funcionando ao longo do caminho, não só no último dia. Ajustes acontecem cedo, quando são baratos."
+              data-en="You see the work running as it's built, not only on the last day. Adjustments happen early, while they're still cheap." data-es="Ves lo que se está construyendo funcionando a lo largo del camino, no solo el último día. Los ajustes ocurren temprano, cuando son baratos.">
+            </p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3 class="step__title" data-pt="Entrega e suporte" data-en="Handover &amp; support" data-es="Entrega y soporte">Entrega e suporte</h3>
+            <p class="step__text"
+              data-pt="Deploy, código documentado e um período de acompanhamento. O projeto fica seu, sem ficar refém de quem construiu."
+              data-en="Deployment, documented code and a support window. The project is yours, with no lock-in to whoever built it." data-es="Despliegue, código documentado y un período de acompañamiento. El proyecto queda tuyo, sin quedar atado a quien lo construyó.">
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-pt="Projetos" data-en="Work" data-es="Proyectos">Projetos</p>
+          <h2 class="section__title" data-pt="Coisas que eu construí" data-en="Things I've built" data-es="Cosas que he construido">Coisas que eu construí
+          </h2>
+          <p class="section__sub"
+            data-pt="Parte do código é privado ou de cliente, então descrevo o problema, a solução e a stack. Posso mostrar detalhes numa conversa."
+            data-en="Some of the code is private or client-owned, so I describe the problem, the solution and the stack. Happy to walk through the details in a call." data-es="Parte del código es privado o del cliente, así que describo el problema, la solución y el stack. Puedo mostrar los detalles en una conversación.">
+          </p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrar projetos">
+          <button type="button" class="chip is-active" data-filter="all" data-pt="Todos" data-en="All" data-es="Todos">Todos</button>
+          <button type="button" class="chip" data-filter="backend" data-pt="Backend &amp; APIs"
+            data-en="Backend &amp; APIs" data-es="Backend &amp; APIs">Backend &amp; APIs</button>
+          <button type="button" class="chip" data-filter="web" data-pt="Web" data-en="Web" data-es="Web">Web</button>
+          <button type="button" class="chip" data-filter="mobile" data-pt="Mobile" data-en="Mobile" data-es="Móvil">Mobile</button>
+          <button type="button" class="chip" data-filter="ai" data-pt="IA &amp; Automação"
+            data-en="AI &amp; Automation" data-es="IA &amp; Automatización">IA &amp; Automação</button>
         </div>
-    </div>
-    <div class="home-hero__socials">
-        <div class="home-hero__social">
-            <a href="https://linkedin.com/in/brunacrespomello" class="home-hero__social-icon-link" rel="noreferrer" target="_blank">
-                <img src="img/linkedin-dark.svg" alt="Bruna Mello Linkedin Profile" class="home-hero__social-icon">
+
+        <div class="grid grid--work" id="workGrid">
+
+          <!-- Confidential health platform (featured) -->
+          <article class="project project--featured reveal" data-cat="backend web mobile ai">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag tag--accent" data-pt="Destaque" data-en="Featured" data-es="Destacado">Destaque</span>
+                <span class="tag" data-pt="Cliente confidencial" data-en="Confidential client" data-es="Cliente confidencial">Cliente
+                  confidencial</span>
+              </div>
+              <h3 class="project__title" data-pt="Plataforma clínica multi-tenant"
+                data-en="Multi-tenant clinical platform" data-es="Plataforma clínica multi-tenant">Plataforma clínica multi-tenant</h3>
+              <p class="project__role" data-pt="Terapia de movimento e acompanhamento de pacientes"
+                data-en="Movement therapy and patient tracking" data-es="Terapia de movimiento y seguimiento de pacientes">Terapia de movimento e acompanhamento de pacientes</p>
+            </div>
+            <p class="project__text"
+              data-pt="Sistema completo para clínicas acompanharem exercícios e terapia de movimento de pacientes. Backend assíncrono em FastAPI com um schema PostgreSQL por clínica, autenticação JWT e sete níveis de permissão; painel React com métricas de marcha, sincronia de cadência e adesão ao tratamento; app iOS nativo; e processamento de sinal em Python para análise rítmica."
+              data-en="A full system for clinics to track patient exercise and movement therapy. Async FastAPI backend with one PostgreSQL schema per clinic, JWT auth and seven permission levels; React dashboard with gait metrics, cadence sync and treatment adherence; a native iOS app; and Python signal processing for rhythm analysis." data-es="Sistema completo para que las clínicas hagan seguimiento de ejercicios y terapia de movimiento de pacientes. Backend asíncrono en FastAPI con un schema PostgreSQL por clínica, autenticación JWT y siete niveles de permiso; panel React con métricas de marcha, sincronía de cadencia y adherencia al tratamiento; app iOS nativa; y procesamiento de señal en Python para análisis rítmico.">
+            </p>
+            <ul class="project__stack">
+              <li>FastAPI</li>
+              <li>SQLAlchemy 2.0</li>
+              <li>PostgreSQL</li>
+              <li>Alembic</li>
+              <li>React 18</li>
+              <li>MUI</li>
+              <li>Swift</li>
+              <li>Docker</li>
+            </ul>
+          </article>
+
+          <!-- Kinectra -->
+          <article class="project reveal" data-cat="backend web ai">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag tag--accent" data-pt="Projeto de cliente" data-en="Client project" data-es="Proyecto de cliente">Projeto de
+                  cliente</span>
+                <span class="tag" data-pt="Código privado" data-en="Private code" data-es="Código privado">Código privado</span>
+              </div>
+              <h3 class="project__title">KinectraHealth</h3>
+              <p class="project__role" data-pt="Marketplace B2B de fisioterapia (EUA)"
+                data-en="B2B physiotherapy marketplace (US)" data-es="Marketplace B2B de fisioterapia (EE. UU.)">Marketplace B2B de fisioterapia (EUA)</p>
+            </div>
+            <p class="project__text"
+              data-pt="Marketplace multi-tenant que conecta clínicas e empresas de fisioterapia a profissionais nos Estados Unidos: publicação de vagas, candidaturas, busca de talentos com filtros e mapa, e dashboards. Inclui um conselheiro de carreira com agentes de IA que analisam mercado, lacunas de habilidades e faixa salarial."
+              data-en="A multi-tenant marketplace connecting physiotherapy clinics and companies with practitioners in the US: job postings, applications, talent search with filters and a map view, and analytics dashboards. Includes an AI career advisor whose agents analyse the market, skill gaps and salary ranges." data-es="Marketplace multi-tenant que conecta clínicas y empresas de fisioterapia con profesionales en Estados Unidos: publicación de vacantes, postulaciones, búsqueda de talento con filtros y mapa, y dashboards. Incluye un asesor de carrera con agentes de IA que analizan mercado, brechas de habilidades y rango salarial.">
+            </p>
+            <ul class="project__stack">
+              <li>Python</li>
+              <li>Pydantic-AI</li>
+              <li>Google Gemini</li>
+              <li>Multi-tenant</li>
+              <li>Docker</li>
+            </ul>
+          </article>
+
+          <!-- Work Security -->
+          <article class="project reveal" data-cat="web">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag tag--accent" data-pt="Projeto de cliente" data-en="Client project" data-es="Proyecto de cliente">Projeto de
+                  cliente</span>
+              </div>
+              <h3 class="project__title">Grupo Work Security</h3>
+              <p class="project__role" data-pt="Site institucional entregue" data-en="Delivered marketing site" data-es="Sitio institucional entregado">Site
+                institucional entregue</p>
+            </div>
+            <p class="project__text"
+              data-pt="Site one-page para uma empresa de segurança patrimonial e facilities: apresentação, serviços, diferenciais e formulário de contato. Estático, rápido e barato de hospedar: o formato certo para quem precisa de presença online, não de um sistema."
+              data-en="A one-page site for a private security and facility-services company: intro, services, differentiators and a contact form. Static, fast and cheap to host: the right format for a business that needs presence, not a system." data-es="Sitio one-page para una empresa de seguridad patrimonial y servicios generales: presentación, servicios, diferenciales y formulario de contacto. Estático, rápido y barato de alojar: el formato correcto para quien necesita presencia online, no un sistema.">
+            </p>
+            <ul class="project__stack">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+            </ul>
+          </article>
+
+          <!-- Chatbot para construtoras -->
+          <article class="project reveal" data-cat="ai backend">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag tag--accent" data-pt="Projeto de cliente" data-en="Client project" data-es="Proyecto de cliente">Projeto de
+                  cliente</span>
+              </div>
+              <h3 class="project__title" data-pt="Atendimento virtual para construtoras"
+                data-en="Virtual assistant for construction firms" data-es="Atención virtual para constructoras">Atendimento virtual para construtoras</h3>
+              <p class="project__role" data-pt="Bot de atendimento ao cliente" data-en="Customer service bot" data-es="Bot de atención al cliente">Bot de
+                atendimento ao cliente</p>
+            </div>
+            <p class="project__text"
+              data-pt="Bots de atendimento no WhatsApp para empresas de construção: respondem as dúvidas mais frequentes, qualificam o interessado e encaminham o contato para a equipe certa, no canal que o cliente já usa, sem deixar ninguém esperando fora do horário comercial."
+              data-en="WhatsApp customer service bots for construction companies: they answer the most common questions, qualify the lead and route the contact to the right team, on the channel the customer already uses, so nobody waits until business hours." data-es="Bots de atención por WhatsApp para empresas de construcción: responden las dudas más frecuentes, califican al interesado y derivan el contacto al equipo correcto, en el canal que el cliente ya usa, sin dejar a nadie esperando fuera del horario comercial.">
+            </p>
+            <ul class="project__stack">
+              <li>WhatsApp</li>
+              <li data-pt="Chatbot" data-en="Chatbot" data-es="Chatbot">Chatbot</li>
+              <li data-pt="Atendimento automatizado" data-en="Automated support" data-es="Atención automatizada">Atendimento automatizado</li>
+              <li data-pt="Captação de leads" data-en="Lead capture" data-es="Captación de leads">Captação de leads</li>
+            </ul>
+          </article>
+
+          <!-- Sites para empresas de serviço -->
+          <article class="project reveal" data-cat="web">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag tag--accent" data-pt="Projetos de cliente" data-en="Client projects" data-es="Proyectos de cliente">Projetos de
+                  cliente</span>
+              </div>
+              <h3 class="project__title" data-pt="Sites para empresas de serviço"
+                data-en="Sites for service businesses" data-es="Sitios para empresas de servicios">Sites para empresas de serviço</h3>
+              <p class="project__role" data-pt="Estacionamentos, guinchos e afins"
+                data-en="Parking lots, towing and similar" data-es="Estacionamientos, grúas y afines">Estacionamentos, guinchos e afins</p>
+            </div>
+            <p class="project__text"
+              data-pt="Sites institucionais entregues para negócios locais como estacionamentos, guinchos e prestadores de serviço: apresentação da empresa, serviços, área de atendimento e contato direto. Rápidos, adaptados ao celular e baratos de manter no ar."
+              data-en="Marketing sites delivered for local businesses such as parking lots, towing services and other service providers: company intro, services, coverage area and direct contact. Fast, mobile-friendly and cheap to keep online." data-es="Sitios institucionales entregados para negocios locales como estacionamientos, grúas y prestadores de servicios: presentación de la empresa, servicios, zona de cobertura y contacto directo. Rápidos, adaptados al móvil y baratos de mantener online.">
+            </p>
+            <ul class="project__stack">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li data-pt="Site estático" data-en="Static site" data-es="Sitio estático">Site estático</li>
+              <li data-pt="Responsivo" data-en="Responsive" data-es="Responsive">Responsivo</li>
+            </ul>
+          </article>
+
+          <!-- Sistemas para imobiliárias -->
+          <article class="project reveal" data-cat="backend web">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag tag--accent" data-pt="Projeto de cliente" data-en="Client project" data-es="Proyecto de cliente">Projeto de
+                  cliente</span>
+              </div>
+              <h3 class="project__title" data-pt="Sistemas para imobiliárias"
+                data-en="Systems for real estate agencies" data-es="Sistemas para inmobiliarias">Sistemas para imobiliárias</h3>
+              <p class="project__role" data-pt="Gestão de imóveis e interessados"
+                data-en="Property and lead management" data-es="Gestión de propiedades e interesados">Gestão de imóveis e interessados</p>
+            </div>
+            <p class="project__text"
+              data-pt="Sistemas de gestão para imobiliárias: cadastro de imóveis com fotos e características, busca com filtros para o cliente final, e painel administrativo para a equipe acompanhar contatos e negociações."
+              data-en="Management systems for real estate agencies: property records with photos and attributes, filtered search for the end customer, and an admin dashboard for the team to follow up on leads and deals." data-es="Sistemas de gestión para inmobiliarias: registro de propiedades con fotos y características, búsqueda con filtros para el cliente final, y panel administrativo para que el equipo haga seguimiento de contactos y negociaciones.">
+            </p>
+            <ul class="project__stack">
+              <li data-pt="Painel administrativo" data-en="Admin dashboard" data-es="Panel administrativo">Painel administrativo</li>
+              <li data-pt="Busca com filtros" data-en="Filtered search" data-es="Búsqueda con filtros">Busca com filtros</li>
+              <li data-pt="Upload de imagens" data-en="Image upload" data-es="Carga de imágenes">Upload de imagens</li>
+            </ul>
+          </article>
+
+          <!-- SGE -->
+          <article class="project reveal" data-cat="backend web">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag" data-pt="Código privado" data-en="Private code" data-es="Código privado">Código privado</span>
+              </div>
+              <h3 class="project__title" data-pt="SGE: Gestão de estoque" data-en="SGE: Inventory management" data-es="SGE: Gestión de inventario">SGE: Gestão de estoque</h3>
+              <p class="project__role" data-pt="Sistema web para pequeno comércio"
+                data-en="Web system for small retail" data-es="Sistema web para pequeño comercio">Sistema web para pequeno comércio</p>
+            </div>
+            <p class="project__text"
+              data-pt="Aplicação Django para controlar produtos, categorias, marcas, fornecedores e movimentações de estoque. Entradas e saídas atualizam a quantidade automaticamente, e o dashboard calcula custo, faturamento, lucro e vendas dos últimos sete dias."
+              data-en="A Django app to manage products, categories, brands, suppliers and stock movements. Inflows and outflows keep quantities in sync automatically, and the dashboard computes cost, revenue, profit and the last seven days of sales." data-es="Aplicación Django para controlar productos, categorías, marcas, proveedores y movimientos de inventario. Las entradas y salidas actualizan la cantidad automáticamente, y el dashboard calcula costo, facturación, ganancia y ventas de los últimos siete días.">
+            </p>
+            <ul class="project__stack">
+              <li>Django</li>
+              <li>PostgreSQL</li>
+              <li>Charts</li>
+            </ul>
+          </article>
+
+          <!-- Car API -->
+          <article class="project reveal" data-cat="backend">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag" data-pt="Código privado" data-en="Private code" data-es="Código privado">Código privado</span>
+              </div>
+              <h3 class="project__title" data-pt="Car API: marketplace de veículos"
+                data-en="Car API: vehicle marketplace" data-es="Car API: marketplace de vehículos">Car API: marketplace de veículos</h3>
+              <p class="project__role" data-pt="API REST assíncrona" data-en="Async REST API" data-es="API REST asíncrona">API REST assíncrona</p>
+            </div>
+            <p class="project__text"
+              data-pt="API em FastAPI com SQLAlchemy 2.0 assíncrono: usuários, marcas e veículos, com hash de senha em Argon2, validação por Pydantic, busca paginada e migrações Alembic. Um bom exemplo do formato de uma API pequena e bem estruturada."
+              data-en="A FastAPI service on async SQLAlchemy 2.0: users, brands and vehicles, with Argon2 password hashing, Pydantic validation, paginated search and Alembic migrations. A good example of what a small, well-structured API looks like." data-es="API en FastAPI con SQLAlchemy 2.0 asíncrono: usuarios, marcas y vehículos, con hash de contraseña en Argon2, validación por Pydantic, búsqueda paginada y migraciones Alembic. Un buen ejemplo de cómo se ve una API pequeña y bien estructurada.">
+            </p>
+            <ul class="project__stack">
+              <li>FastAPI</li>
+              <li>SQLAlchemy 2.0</li>
+              <li>Alembic</li>
+              <li>Pydantic</li>
+            </ul>
+          </article>
+
+          <!-- Parking -->
+          <article class="project reveal" data-cat="backend web">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag" data-pt="Código privado" data-en="Private code" data-es="Código privado">Código privado</span>
+              </div>
+              <h3 class="project__title" data-pt="Sistema de estacionamento" data-en="Parking management system" data-es="Sistema de estacionamiento">Sistema
+                de estacionamento</h3>
+              <p class="project__role" data-pt="Mensalistas e rotativo" data-en="Monthly passes and hourly parking" data-es="Abonados y rotativo">
+                Mensalistas e rotativo</p>
+            </div>
+            <p class="project__text"
+              data-pt="Aplicação Django para a operação diária de um estacionamento: cadastro de pessoas e veículos, mensalistas e seus pagamentos, e controle rotativo com cálculo automático de horas e valor devido a partir da tarifa configurada."
+              data-en="A Django app for a parking lot's daily operation: people and vehicle records, monthly-pass tenants and their payments, and hourly parking with automatic time and amount-due calculation from the configured rate." data-es="Aplicación Django para la operación diaria de un estacionamiento: registro de personas y vehículos, abonados y sus pagos, y control rotativo con cálculo automático de horas y monto adeudado a partir de la tarifa configurada.">
+            </p>
+            <ul class="project__stack">
+              <li>Django</li>
+              <li>CRUD</li>
+              <li>Admin</li>
+            </ul>
+          </article>
+
+          <!-- Beat Studio -->
+          <article class="project reveal" data-cat="ai backend">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag" data-pt="Código privado" data-en="Private code" data-es="Código privado">Código privado</span>
+              </div>
+              <h3 class="project__title">Beat Studio</h3>
+              <p class="project__role" data-pt="Processamento de áudio em lote" data-en="Batch audio processing" data-es="Procesamiento de audio por lotes">
+                Processamento de áudio em lote</p>
+            </div>
+            <p class="project__text"
+              data-pt="Ferramenta desktop que gera trilhas de metrônomo sobre dezenas de faixas de uma vez: lê as marcações de batida, sobrepõe o clique na posição exata e exporta um novo áudio por música. Trabalho manual de horas resolvido em um clique."
+              data-en="A desktop tool that generates metronome click tracks over dozens of songs at once: it reads beat annotations, overlays the click at the exact position and exports a new audio file per track. Hours of manual work in one click." data-es="Herramienta de escritorio que genera pistas de metrónomo sobre decenas de temas de una vez: lee las marcas de tiempo, superpone el clic en la posición exacta y exporta un nuevo audio por canción. Horas de trabajo manual resueltas en un clic.">
+            </p>
+            <ul class="project__stack">
+              <li>Python</li>
+              <li>Flet</li>
+              <li>Áudio · DSP</li>
+            </ul>
+          </article>
+
+          <!-- beatTap -->
+          <article class="project reveal" data-cat="mobile">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag" data-pt="Código privado" data-en="Private code" data-es="Código privado">Código privado</span>
+              </div>
+              <h3 class="project__title">beatTap</h3>
+              <p class="project__role" data-pt="App móvel de captura de ritmo" data-en="Rhythm capture mobile app" data-es="App móvil de captura de ritmo">App
+                móvel de captura de ritmo</p>
+            </div>
+            <p class="project__text"
+              data-pt="App em React Native com Expo e TypeScript para marcar o tempo de uma faixa por toque na tela e exportar as batidas para uso em outras ferramentas. Build nativo para iOS e Android a partir de uma base de código só."
+              data-en="A React Native app built with Expo and TypeScript to tap out a track's tempo on screen and export the beats for use in other tools. Native iOS and Android builds from a single codebase." data-es="App en React Native con Expo y TypeScript para marcar el tempo de un tema tocando la pantalla y exportar los tiempos para usarlos en otras herramientas. Build nativo para iOS y Android desde una sola base de código.">
+            </p>
+            <ul class="project__stack">
+              <li>React Native</li>
+              <li>Expo</li>
+              <li>TypeScript</li>
+            </ul>
+          </article>
+
+          <!-- Photo organizer -->
+          <article class="project reveal" data-cat="ai">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag" data-pt="Código privado" data-en="Private code" data-es="Código privado">Código privado</span>
+              </div>
+              <h3 class="project__title" data-pt="Organizador de fotos" data-en="Photo organizer" data-es="Organizador de fotos">Organizador de fotos
+              </h3>
+              <p class="project__role" data-pt="Automação de desktop" data-en="Desktop automation" data-es="Automatización de escritorio">Automação de desktop
+              </p>
+            </div>
+            <p class="project__text"
+              data-pt="Automação em Python que lê a data de captura no EXIF e organiza milhares de fotos em pastas por ano e dia, com fallback para a data do arquivo. Empacotada como executável do Windows, com atalho no menu de clique direito."
+              data-en="A Python automation that reads the EXIF capture date and files thousands of photos into year/day folders, falling back to the file date. Packaged as a Windows executable with a right-click menu shortcut." data-es="Automatización en Python que lee la fecha de captura del EXIF y organiza miles de fotos en carpetas por año y día, con respaldo en la fecha del archivo. Empaquetada como ejecutable de Windows, con acceso en el menú del clic derecho.">
+            </p>
+            <ul class="project__stack">
+              <li>Python</li>
+              <li>Pillow</li>
+              <li>PyInstaller</li>
+            </ul>
+          </article>
+
+          <!-- Integrations -->
+          <article class="project reveal" data-cat="ai backend">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag" data-pt="Código privado" data-en="Private code" data-es="Código privado">Código privado</span>
+              </div>
+              <h3 class="project__title" data-pt="Bot de cotação no WhatsApp" data-en="WhatsApp quote bot" data-es="Bot de cotización por WhatsApp">Bot de
+                cotação no WhatsApp</h3>
+              <p class="project__role" data-pt="Integração entre APIs" data-en="API-to-API integration" data-es="Integración entre APIs">Integração entre
+                APIs</p>
+            </div>
+            <p class="project__text"
+              data-pt="Rotina que consulta a cotação de moedas e criptomoedas numa API pública e dispara o resultado por WhatsApp. É a base de qualquer bot de alerta: buscar um dado em algum lugar e avisar alguém quando ele mudar."
+              data-en="A routine that pulls currency and crypto rates from a public API and pushes the result over WhatsApp. It's the backbone of any alert bot: fetch a number somewhere, notify someone when it moves." data-es="Rutina que consulta la cotización de monedas y criptomonedas en una API pública y envía el resultado por WhatsApp. Es la base de cualquier bot de alertas: buscar un dato en algún lado y avisar a alguien cuando cambie.">
+            </p>
+            <ul class="project__stack">
+              <li>Python</li>
+              <li>REST</li>
+              <li>WhatsApp API</li>
+            </ul>
+          </article>
+
+          <!-- Java Spring -->
+          <article class="project reveal" data-cat="backend">
+            <div class="project__head">
+              <div class="project__badges">
+                <span class="tag" data-pt="Código privado" data-en="Private code" data-es="Código privado">Código privado</span>
+              </div>
+              <h3 class="project__title" data-pt="API de Produtos em Java/Spring" data-en="Products API in Java/Spring" data-es="API de Productos en Java/Spring">
+                API de Produtos em Java/Spring</h3>
+              <p class="project__role" data-pt="CRUD REST com PostgreSQL" data-en="REST CRUD with PostgreSQL" data-es="CRUD REST con PostgreSQL">CRUD REST
+                com PostgreSQL</p>
+            </div>
+            <p class="project__text"
+              data-pt="API REST em Java com Spring para cadastro, consulta, atualização e remoção de produtos em PostgreSQL, junto de projetos com Spring Data JPA, Hibernate e Maven. Para quando o cliente já roda em ecossistema Java."
+              data-en="A Java/Spring REST API for creating, reading, updating and deleting products in PostgreSQL, alongside projects using Spring Data JPA, Hibernate and Maven. For clients already running on a Java stack." data-es="API REST en Java con Spring para crear, consultar, actualizar y eliminar productos en PostgreSQL, junto a proyectos con Spring Data JPA, Hibernate y Maven. Para cuando el cliente ya corre en un ecosistema Java.">
+            </p>
+            <ul class="project__stack">
+              <li>Java</li>
+              <li>Spring</li>
+              <li>JPA · Hibernate</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--alt" id="about">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-pt="Sobre" data-en="About" data-es="Sobre mí">Sobre</p>
+          <h2 class="section__title" data-pt="Quem está do outro lado" data-en="Who's on the other side" data-es="Quién está del otro lado">Quem está do
+            outro lado</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__intro reveal">
+            <img class="about__photo" src="img/profile.png" alt="Bruna Mello" width="120" height="120" loading="lazy">
+            <div>
+              <p class="about__text"
+                data-pt="Trabalho como engenheira de software em projetos que atravessam a stack inteira: modelo de dados e API, painel web, app mobile e o deploy que junta tudo. Boa parte da minha experiência recente é em saúde: plataformas multi-tenant, dados sensíveis, papéis e permissões bem definidos."
+                data-en="I work as a software engineer on projects that span the whole stack: data model and API, web dashboard, mobile app and the deployment that ties it together. Much of my recent experience is in healthcare: multi-tenant platforms, sensitive data, carefully defined roles and permissions." data-es="Trabajo como ingeniera de software en proyectos que atraviesan todo el stack: modelo de datos y API, panel web, app móvil y el despliegue que lo une todo. Buena parte de mi experiencia reciente es en salud: plataformas multi-tenant, datos sensibles, roles y permisos bien definidos.">
+              </p>
+              <p class="about__text"
+                data-pt="Também entrego para negócios bem fora do mundo da tecnologia: construtoras, imobiliárias, estacionamentos, guinchos, empresas de segurança. Sei traduzir o jeito que a empresa já trabalha para dentro do sistema, em vez de obrigar todo mundo a mudar de rotina."
+                data-en="I also deliver for businesses well outside the tech world: construction firms, real estate agencies, parking lots, towing services, security companies. I translate how the business already works into the system, instead of forcing everyone to change their routine." data-es="También entrego para negocios bien fuera del mundo de la tecnología: constructoras, inmobiliarias, estacionamientos, grúas, empresas de seguridad. Sé traducir la forma en que la empresa ya trabaja hacia dentro del sistema, en vez de obligar a todos a cambiar de rutina.">
+              </p>
+              <p class="about__text"
+                data-pt="Também gosto de projeto pequeno. Um script que arruma dez mil arquivos, um bot que avisa quando algo muda, uma API de três endpoints bem feita. Esse tipo de coisa costuma dar mais retorno por real gasto do que qualquer sistema grande."
+                data-en="I also enjoy small projects. A script that sorts ten thousand files, a bot that pings you when something changes, a clean three-endpoint API. That kind of work usually returns more per dollar than any large system." data-es="También me gustan los proyectos pequeños. Un script que ordena diez mil archivos, un bot que avisa cuando algo cambia, una API de tres endpoints bien hecha. Ese tipo de cosas suele dar más retorno por lo invertido que cualquier sistema grande.">
+              </p>
+              <p class="about__text"
+                data-pt="Escrevo código para ser lido depois: documentado, testável e sem amarras com quem construiu."
+                data-en="I write code meant to be read later: documented, testable, and free of lock-in to whoever built it." data-es="Escribo código para que se pueda leer después: documentado, testeable y sin ataduras con quien lo construyó.">
+              </p>
+            </div>
+          </div>
+
+          <div class="about__skills reveal">
+            <div class="skillset">
+              <h3 data-pt="Backend" data-en="Backend" data-es="Backend">Backend</h3>
+              <ul>
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>Django</li>
+                <li>Java</li>
+                <li>Spring</li>
+                <li>SQLAlchemy</li>
+                <li>PostgreSQL</li>
+                <li>SQLite</li>
+                <li>Alembic</li>
+              </ul>
+            </div>
+            <div class="skillset">
+              <h3 data-pt="Web" data-en="Web" data-es="Web">Web</h3>
+              <ul>
+                <li>React</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>MUI</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Chart.js</li>
+              </ul>
+            </div>
+            <div class="skillset">
+              <h3 data-pt="Mobile" data-en="Mobile" data-es="Móvil">Mobile</h3>
+              <ul>
+                <li>Swift</li>
+                <li>SwiftUI</li>
+                <li>React Native</li>
+                <li>Expo</li>
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>Android</li>
+              </ul>
+            </div>
+            <div class="skillset">
+              <h3 data-pt="IA &amp; Dados" data-en="AI &amp; Data" data-es="IA &amp; Datos">IA &amp; Dados</h3>
+              <ul>
+                <li>LangChain</li>
+                <li>Pydantic-AI</li>
+                <li>LLMs</li>
+                <li data-pt="Agentes de IA" data-en="AI agents" data-es="Agentes de IA">Agentes de IA</li>
+                <li>Pandas</li>
+                <li>Jupyter</li>
+              </ul>
+            </div>
+            <div class="skillset">
+              <h3 data-pt="Infra &amp; Ferramentas" data-en="Infra &amp; Tooling" data-es="Infra &amp; Herramientas">Infra &amp; Ferramentas</h3>
+              <ul>
+                <li>Docker</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Firebase</li>
+                <li>Playwright</li>
+                <li>Makefile</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <aside class="note reveal">
+          <div>
+            <h3 class="note__title" data-pt="Aberta a oportunidades" data-en="Open to opportunities" data-es="Abierta a oportunidades">Aberta a
+              oportunidades</h3>
+            <p class="note__text"
+              data-pt="Além de projetos freelance, considero posições como engenheira de software (backend ou full-stack), remotas ou híbridas."
+              data-en="Beyond freelance projects, I'm open to software engineer roles (backend or full-stack), remote or hybrid." data-es="Además de proyectos freelance, considero posiciones como ingeniera de software (backend o full-stack), remotas o híbridas.">
+            </p>
+          </div>
+          <a class="btn btn--ghost" href="docs/Bruna-Mello-CV.pdf">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /><path d="M7 11l5 5l5 -5" /><path d="M12 4l0 12" /></svg>
+            <span data-pt="Baixar currículo" data-en="Download CV" data-es="Descargar CV">Baixar currículo</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--cta" id="contact">
+      <div class="aurora aurora--cta" aria-hidden="true"><span></span><span></span></div>
+      <div class="wrap">
+        <div class="cta reveal">
+          <p class="eyebrow" data-pt="Contato" data-en="Contact" data-es="Contacto">Contato</p>
+          <h2 class="cta__title" data-pt="Me conte o que você precisa construir" data-en="Tell me what you need built" data-es="Cuéntame qué necesitas construir">
+            Me conte o que você precisa construir</h2>
+          <p class="cta__text"
+            data-pt="Se você já sabe o que quer, mando uma proposta. Se ainda não sabe, a gente conversa e descobre o menor caminho até lá. A primeira conversa não custa nada."
+            data-en="If you already know what you want, I'll send a proposal. If you don't yet, we'll talk it through and find the shortest path there. The first conversation is free." data-es="Si ya sabes lo que quieres, te envío una propuesta. Si todavía no, conversamos y encontramos el camino más corto hasta allá. La primera conversación no cuesta nada.">
+          </p>
+
+          <div class="cta__actions">
+            <a class="btn btn--primary btn--lg" href="mailto:brunacrespomello@gmail.com" data-whatsapp>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" /><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" /></svg>
+              <span>WhatsApp</span>
             </a>
-        </div>
-        <div class="home-hero__social">
-            <a href="https://github.com/brunamello" class="home-hero__social-icon-link" rel="noreferrer" target="_blank">
-                <img src="img/github-dark.svg" alt="Bruna Mello Github Profile" class="home-hero__social-icon">
+            <a class="btn btn--ghost btn--lg" href="mailto:brunacrespomello@gmail.com"
+              aria-label="brunacrespomello@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></svg>
+              <span data-pt="E-mail" data-en="Email" data-es="Correo">E-mail</span>
             </a>
+          </div>
+
+          <div class="cta__links">
+            <a href="https://www.linkedin.com/in/brunacrespomello/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/BrunaMello" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="docs/Bruna-Mello-CV.pdf" data-pt="Currículo" data-en="Résumé" data-es="CV">Currículo</a>
+          </div>
         </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__copy">© <span id="year"></span> Bruna Mello</p>
+      <p class="footer__made" data-pt="Site estático, sem framework, hospedado no GitHub Pages."
+        data-en="Static site, no framework, hosted on GitHub Pages." data-es="Sitio estático, sin framework, alojado en GitHub Pages."></p>
     </div>
-    <div class="home-hero__mouse-scroll-cont">
-        <div class="mouse"></div>
-    </div>
-</section>
+  </footer>
 
-<!--About Section-->
-<section id="about" class="about sec-pad">
-    <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-med">
-            <span class="heading-sec__main">About Me</span>
-            <span class="heading-sec__sub">
-          Here you will find more information about me, what I do, and my
-          current skills mostly in terms of programming and technology
-        </span>
-        </h2>
-        <div class="about__content">
-            <div class="about__content-main">
-                <h3 class="about__content-title">Get to know me!</h3>
-                <div class="about__content-details">
-                    <p class="about__content-details-para">
-                        I'm a <strong>Mobile Developer</strong> building
-                        Apps and Web Applications that leads to the
-                        success of the overall product. Check out some of my work in the
-                        <strong>Projects</strong> section.
-                    </p>
-                    <p class="about__content-details-para">
-                        I'm open to <strong>Job</strong> opportunities where I can
-                        contribute, learn and grow. If you have a good opportunity that
-                        matches my skills and experience then don't hesitate to
-                        <strong>contact</strong> me.
-                    </p>
-                </div>
-                <a href="./#contact" class="btn btn--med btn--theme dynamicBgClr">Contact</a>
-            </div>
-            <div class="about__content-skills">
-                <h3 class="about__content-title">My Skills</h3>
-                <div class="skills">
-                    <div class="skills__skill"><img class="img-skill" src="img/swift.svg" alt="swift-logo"></div>
-                    <div class="skills__skill"><img class="img-skill" src="img/Flutter-Light.svg" alt="flutter-logo"></div>
-                    <div class="skills__skill"><img class="img-skill" src="img/Dart-Light.svg" alt="dart-logo"></div>
-                    <div class="skills__skill"><img class="img-skill" src="img/Java-Light.svg" alt="java-logo"></div>
-                    <div class="skills__skill"><img class="img-skill" src="img/AndroidStudio-Light.svg" alt="android-logo"></div>
-                    <div class="skills__skill"><img class="img-skill" src="img/Git.svg" alt="git-logo"></div>
-                    <div class="skills__skill"><img class="img-skill" src="img/Github-Light.svg" alt="github-logo"></div>
-                    <div class="skills__skill"><img class="img-skill" src="img/JavaScript.svg" alt="javascript-logo"></div>
-                    <div class="skills__skill"><img class="img-skill" src="img/React-Light.svg" alt="react-logo"></div>
-                    <div class="skills__skill"><img class="img-skill" src="img/Firebase-Light.svg" alt="firebase-logo"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!--Project Section -->
-<section id="projects" class="projects sec-pad">
-    <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-bg">
-            <span class="heading-sec__main">Projects</span>
-            <span class="heading-sec__sub">
-          Here you will find some of the personal and clients projects that I
-          created with each project containing its own case study
-        </span>
-        </h2>
-
-        <div class="projects__content">
-
-            <div class="projects__row">
-                <div class="projects__row-img-cont">
-                    <img src="img/todo-list-app.png" alt="Software Screenshot" class="projects__row-img" loading="lazy">
-                </div>
-                <div class="projects__row-content">
-                    <h3 class="projects__row-content-title">To Do List App</h3>
-                    <p class="projects__row-content-desc">
-                        Developed with Swift, this feature-rich application offers a seamless user experience with its clean and modern interface. SwiftTasks empowers you to effortlessly organize your tasks, set priorities, and manage deadlines, ensuring you stay on top of your commitments.
-                    </p>
-                    <a class="btn btn--med btn--theme dynamicBgClr" href="https://github.com/BrunaMello/mell-to-do-list" target="_blank">GitHub Page</a>
-                </div>
-            </div>
-
-<!-- Panucci Ristorante -->
-            <div class="projects__row">
-                <div class="projects__row-content">
-                    <h3 class="projects__row-content-title">Panucci Ristorante</h3>
-                    <p class="projects__row-content-desc">
-                        Introducing the exquisite Ristorante App, crafted with Flutter, a remarkable mobile application that brings the culinary world to your fingertips. With an elegant and intuitive user interface, the app allows you to effortlessly discover, reserve, and order from your favorite eateries with just a few taps.
-                    </p>
-                    <a class="btn btn--med btn--theme dynamicBgClr" href="https://github.com/BrunaMello/alura_flutter-applying_contraints_and_responsive_layouts" target="_blank">GitHub Page</a>
-                </div>
-                <div class="projects__row-img-cont">
-                    <img src="img/panucci-home-screen.png" alt="Software Screenshot" class="projects__row-img" loading="lazy">
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!--Contact Section-->
-<section id="contact" class="contact sec-pad dynamicBg">
-    <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-med">
-            <span class="heading-sec__main heading-sec__main--lt">Contact</span>
-            <a href = "mailto: brunacrespomello@gmail.com" class="heading-sec__sub heading-sec__sub--lt">brunacrespomello@gmail.com</a>
-        </h2>
-        <div class="row">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div>
-                        <img src="/img/linkedin-dark.svg" class="contact__icon"/>
-                        <br></br>
-                        <a class="heading-sec__sub heading-sec__sub--lt" href="https://www.linkedin.com/in/brunacrespomello/">LinkedIn</a>
-                    </div>
-                    <div>
-                        <img src="/img/curriculum-vitae-svgrepo-com.svg" class="contact__icon"/>
-                        <br></br>
-                        <a class="heading-sec__sub heading-sec__sub--lt" href="docs/Bruna%20Mello%20CS.docx">CV</a>
-                    </div>
-                    <div>
-                        <img src="/img/github-dark.svg" class="contact__icon"/>
-                        <br></br>
-                        <a class="heading-sec__sub heading-sec__sub--lt" href="https://github.com/BrunaMello">GitHub</a><br></br>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        </div>
-<!--        <div class="contact__form-container">-->
-<!--            <form action="https://formsubmit.co/brunacrespomello@gmail.com" method="POST" class="contact__form">-->
-
-<!--                <div class="contact__form-field">-->
-<!--                    <label class="contact__form-label" for="name">Name</label>-->
-<!--                    <input required-->
-<!--                           placeholder="Enter your name"-->
-<!--                           type="text"-->
-<!--                           class="contact__form-input"-->
-<!--                           name="name"-->
-<!--                           id="name">-->
-<!--                </div>-->
-
-<!--                <div class="contact__form-field">-->
-<!--                    <label class="contact__form-label" for="email">Email</label>-->
-<!--                    <input required-->
-<!--                           placeholder="Enter your email"-->
-<!--                           type="email"-->
-<!--                           class="contact__form-input"-->
-<!--                           name="email"-->
-<!--                           id="email">-->
-<!--                </div>-->
-
-<!--                <div class="contact__form-field">-->
-<!--                    <label class="contact__form-label" for="message">Message</label>-->
-<!--                    <textarea required-->
-<!--                              cols="10"-->
-<!--                              rows="5"-->
-<!--                              placeholder="Enter your message"-->
-<!--                              class="contact__form-input"-->
-<!--                              name="message"-->
-<!--                              id="message">-->
-<!--                    </textarea>-->
-<!--                </div>-->
-<!--                <button type="submit" class="btn btn&#45;&#45;theme contact__btn">Submit</button>-->
-<!--            </form>-->
-<!--        </div>-->
-    </div>
-</section>
-
-<!--Footer Section-->
-<footer class="main-footer">
-    <div class="main-container">
-        <div class="main-footer__upper">
-            <div class="main-footer__row main-footer__row-1">
-                <h2 class="heading heading-sm main-footer__heading-sm">
-                    <span>Social</span>
-                </h2>
-                <div class="main-footer__social-cont">
-                    <a target="_blank" rel="noreferrer" href="https://linkedin.com/in/brunacrespomello">
-                        <img class="main-footer__icon" src="https://d33wubrfki0l68.cloudfront.net/7f29579dde49e02480372aa49f7189c5536b0118/34b92/assets/png/linkedin-ico.png" alt="Bruna Mello Linkedin Profile">
-                    </a>
-                    <a target="_blank" rel="noreferrer" href="https://github.com/brunamello">
-                        <img class="main-footer__icon" src="https://d33wubrfki0l68.cloudfront.net/5557d5a11584d7201a38ee1a95200f57a4cc0f88/15085/assets/png/github-ico.png" alt="RammCodes Github Profile">
-                    </a>
-                </div>
-            </div>
-            <div class="main-footer__row main-footer__row-2">
-                <h2 class="heading heading-sm text-lt">Bruna Mello</h2>
-                <p class="main-footer__short-desc">
-                    A Mobile Developer focused in building the Apps and Web Applications that leads to the success of the overall product
-                </p>
-            </div>
-        </div>
-
-        <div class="main-footer__lower">
-            © Copyright
-            <script>document.write(new Date().getFullYear())</script>. Made by
-            <a rel="noreferrer" target="_blank" href="https://brunacrespomello.com">Bruna Mello</a>
-        </div>
-    </div>
-</footer>
-
-<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
-<script src="jsfile.js" crossorigin="anonymous"></script>
+  <script src="main.js"></script>
 </body>
+
 </html>
