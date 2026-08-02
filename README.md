@@ -1,73 +1,77 @@
 # brunamello.github.io
 
-Portfólio de **Bruna Mello**, no ar em **[brunamello.github.io](https://brunamello.github.io)** via GitHub Pages.
+My portfolio, live at **[brunamello.github.io](https://brunamello.github.io)** on GitHub Pages.
 
-O site posiciona a Bruna como engenheira de software disponível para projetos sob demanda — de APIs, bots e automações a plataformas completas — e também sinaliza abertura a oportunidades CLT. Disponível em **português, inglês e espanhol**.
+I designed, wrote and deployed this site myself — the layout, the copy, the CSS design system, the JavaScript and the CV pipeline. It positions me as a software engineer available for project work — from APIs, bots and automations through to full platforms — and it is available in **Portuguese, English and Spanish**.
 
-## Seções
+## Sections
 
-- **Hero** — proposta de valor e CTA de WhatsApp
-- **Serviços** — APIs & backends, automações/bots/integrações, IA aplicada, apps & plataformas
-- **Como trabalho** — escopo, proposta fechada, entregas em ciclos, entrega e suporte
-- **Projetos** — case studies com filtro por categoria (backend, web, mobile, IA)
-- **Sobre** — bio, skills por categoria e nota de disponibilidade para vagas
-- **Contato** — WhatsApp, e-mail, LinkedIn, GitHub e currículo
+- **Hero** — value proposition and WhatsApp CTA
+- **Services** — APIs & backends, automations/bots/integrations, applied AI, apps & platforms
+- **How I work** — scoping, fixed proposal, delivery in cycles, handover and support
+- **Projects** — case studies filterable by category (backend, web, mobile, AI)
+- **About** — bio, skills grouped by category, and a note on availability for full-time roles
+- **Contact** — WhatsApp, email, LinkedIn, GitHub and CV
 
-## Stack
+## Tech I used
 
-Site estático, sem build step, sem framework e sem dependências de runtime.
+I built it as a static site: no framework, no build step and no runtime dependencies. Everything is hand-written HTML, CSS and JavaScript.
 
-| Arquivo | Papel |
+- **HTML5**, semantic and single-page, with every translatable string carried inline in `data-pt` / `data-en` / `data-es` attributes
+- **CSS3** — design tokens in custom properties, light and dark themes, CSS Grid and Flexbox layouts, fluid type, and responsive breakpoints. No Bootstrap
+- **Vanilla JavaScript (ES6+)** — language switching, theme toggle, mobile menu, project filtering, scrollspy and reveal-on-scroll with `IntersectionObserver`, preferences persisted in `localStorage`. No jQuery, no bundler
+- **Tabler Icons** (MIT), inlined as SVG so there is no icon-font request
+- **Google Fonts** — Inter and Sora, the only external assets the page loads
+- **Chrome headless** — a shell script that prints my CV from HTML to PDF
+- **GitHub Pages** for hosting, plus `robots.txt` and `sitemap.xml` for SEO
+
+| File | Role |
 | --- | --- |
-| `index.html` | Página única, semântica; textos em `data-pt` / `data-en` / `data-es` |
-| `styles.css` | Design tokens em CSS custom properties, temas claro/escuro, grid responsivo |
-| `main.js` | Idioma, tema, menu mobile, filtro de projetos, reveal on scroll, scrollspy |
-| `img/`, `docs/` | Foto e logo (só o que é usado) e o PDF do currículo |
-| `cv/` | Fonte do currículo (`cv.html`) e script que gera o PDF |
+| `index.html` | The page itself; trilingual copy in `data-*` attributes |
+| `styles.css` | Design tokens, light/dark themes, responsive grid |
+| `main.js` | Language, theme, mobile menu, project filter, reveal on scroll, scrollspy |
+| `img/`, `docs/` | Photo and logo, and the CV PDF |
+| `cv/` | CV source (`cv.html`) and the script that renders the PDF |
 | `robots.txt`, `sitemap.xml` | SEO |
 
-Fontes **Inter** e **Sora** vêm do Google Fonts. Sem Bootstrap, sem jQuery.
+## Configuring WhatsApp
 
-## Configurar o WhatsApp
-
-O número **não** está preenchido. Enquanto estiver vazio, os botões de WhatsApp caem no e-mail.
-
-Edite a primeira constante de `main.js`:
+The number lives in the first constant of `main.js`. While it is empty, the WhatsApp buttons fall back to email.
 
 ```js
-const WHATSAPP_NUMBER = '5511912345678'; // país + DDD + número, só dígitos
+const WHATSAPP_NUMBER = '5511912345678'; // country + area code + number, digits only
 ```
 
-## Internacionalização
+## Internationalisation
 
-São três idiomas: **PT · EN · ES**. Cada elemento traduzível carrega os três no próprio HTML:
+Three languages: **PT · EN · ES**. Each translatable element carries all three in the markup:
 
 ```html
 <span data-pt="Serviços" data-en="Services" data-es="Servicios">Serviços</span>
 ```
 
-Para trechos com marcação interna, use `data-pt-html` / `data-en-html` / `data-es-html`. O `main.js` troca o conteúdo, o `lang` do documento, o `<title>`, a meta description e a mensagem pré-escrita do WhatsApp. A escolha fica no `localStorage`; sem escolha prévia, o idioma segue o do navegador (`pt-*` → PT, `es-*` → ES, resto → EN).
+For strings with inline markup I use `data-pt-html` / `data-en-html` / `data-es-html`. `main.js` swaps the content, the document `lang`, the `<title>`, the meta description and the prefilled WhatsApp message. The choice is stored in `localStorage`; with no prior choice, the language follows the browser (`pt-*` → PT, `es-*` → ES, everything else → EN).
 
-**Para adicionar um idioma:** acrescente `data-XX` em cada elemento traduzível, uma entrada em `META` e `WHATSAPP_MESSAGE`, o código em `LANGS`, e um `<button class="lang__btn" data-lang="XX">` no header. Nada mais precisa mudar.
+**To add a language:** add `data-XX` to every translatable element, an entry in `META` and `WHATSAPP_MESSAGE`, the code in `LANGS`, and a `<button class="lang__btn" data-lang="XX">` in the header. Nothing else needs to change.
 
-**Para adicionar conteúdo novo:** todo elemento com `data-pt` precisa também de `data-en` e `data-es`, senão ele fica congelado no idioma anterior ao trocar. Para conferir se ficou faltando algum, rode no console do navegador:
+**To add new content:** every element with `data-pt` also needs `data-en` and `data-es`, otherwise it stays frozen in the previous language when switching. To find anything I missed, I run this in the browser console:
 
 ```js
 [...document.querySelectorAll('[data-pt],[data-pt-html]')]
   .filter(e => !(e.dataset.es || e.dataset.esHtml) || !(e.dataset.en || e.dataset.enHtml))
 ```
 
-## Currículo
+## CV
 
-O PDF em `docs/Bruna-Mello-CV.pdf` é **gerado**, não editado à mão. A fonte é `cv/cv.html`.
+The PDF at `docs/Bruna-Mello-CV.pdf` is **generated**, not edited by hand. The source is `cv/cv.html`.
 
 ```bash
 cd cv && ./build.sh
 ```
 
-O script imprime o HTML em PDF via Chrome headless e grava direto em `docs/`. Para mudar o conteúdo, edite `cv/cv.html` e rode o build de novo.
+The script prints the HTML to PDF via Chrome headless and writes straight to `docs/`. To change the content I edit `cv/cv.html` and run the build again.
 
-## Rodar localmente
+## Running locally
 
 ```bash
 python3 -m http.server 8000
@@ -76,10 +80,10 @@ python3 -m http.server 8000
 
 ## Deploy
 
-O GitHub Pages publica automaticamente a partir da branch padrão.
+GitHub Pages publishes automatically from the default branch.
 
-## Contato
+## Contact
 
 - LinkedIn: [linkedin.com/in/brunacrespomello](https://www.linkedin.com/in/brunacrespomello/)
 - GitHub: [github.com/BrunaMello](https://github.com/BrunaMello)
-- E-mail: brunacrespomello@gmail.com
+- Email: brunacrespomello@gmail.com
