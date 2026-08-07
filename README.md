@@ -30,8 +30,8 @@ I built it as a static site: no framework, no build step and no runtime dependen
 | `index.html` | The page itself; trilingual copy in `data-*` attributes |
 | `styles.css` | Design tokens, light/dark themes, responsive grid |
 | `main.js` | Language, theme, mobile menu, project filter, reveal on scroll, scrollspy |
-| `img/`, `docs/` | Photo and logo, and the CV PDF |
-| `cv/` | CV source (`cv.html`) and the script that renders the PDF |
+| `img/`, `docs/` | Photo and logo, and the CV PDFs (one per language) |
+| `cv/` | CV sources (`cv.html`, `cv-es.html`, `cv-pt.html`) and the script that renders the PDFs |
 | `robots.txt`, `sitemap.xml` | SEO |
 
 ## Configuring WhatsApp
@@ -63,13 +63,21 @@ For strings with inline markup I use `data-pt-html` / `data-en-html` / `data-es-
 
 ## CV
 
-The PDF at `docs/Bruna-Mello-CV.pdf` is **generated**, not edited by hand. The source is `cv/cv.html`.
+The PDFs in `docs/` are **generated**, not edited by hand. There is one per language, each with its own HTML source:
+
+| Language | Source | PDF |
+| --- | --- | --- |
+| English | `cv/cv.html` | `docs/Bruna-Mello-CV.pdf` |
+| Spanish | `cv/cv-es.html` | `docs/Bruna-Mello-CV-ES.pdf` |
+| Portuguese | `cv/cv-pt.html` | `docs/Bruna-Mello-CV-PT.pdf` |
 
 ```bash
 cd cv && ./build.sh
 ```
 
-The script prints the HTML to PDF via Chrome headless and writes straight to `docs/`. To change the content I edit `cv/cv.html` and run the build again.
+The script prints each HTML to PDF via Chrome headless and writes straight to `docs/`. To change the content I edit the three sources and run the build again — they are translations of one another, so a change to one belongs in all three.
+
+The download links on the site follow whatever language is on screen: `main.js` keeps a `CV` map and swaps the `href` of every `[data-cv]` element when the language changes. The static HTML points at the Portuguese PDF, so the links still work without JavaScript.
 
 ## Running locally
 

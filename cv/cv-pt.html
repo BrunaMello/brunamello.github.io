@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Bruna Mello - CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================================================
+       Versao em portugues do CV. Traducao de cv.html - qualquer
+       mudanca de conteudo tem que ser feita nos TRES arquivos
+       (cv.html, cv-es.html, cv-pt.html).
+       Regenerar os PDFs com:  cd cv && ./build.sh
+
+       ATS RULES - do not break these, the file is sent to job
+       boards whose parsers are unforgiving:
+         1. SINGLE COLUMN only. A sidebar makes many parsers read
+            straight across the page and interleave the two
+            columns into nonsense.
+         2. No tables, text boxes, images or icons. Real text only.
+         3. Standard section headings (Perfil Profissional /
+            Competencias Tecnicas / Experiencia Profissional /
+            Formacao Academica / Idiomas).
+         4. One job = title line, then "Company | Location", then
+            dates, then bullets. Parsers look for that shape.
+         5. No content in page headers or footers.
+         6. No hyphens:auto - soft hyphens end up inside the
+            extracted words.
+
+       Como no cv-es.html, aqui os acentos SAO usados. Chrome
+       print-to-pdf embute o Inter em UTF-8 e a extracao de texto
+       preserva os acentos.
+
+       Target: ONE A4 page. If content spills over, cut bullets
+       first, then lower --fs by 0.2pt at a time.
+       ========================================================= */
+
+    @page {
+      size: A4;
+      margin: 10mm 12mm 8mm;
+    }
+
+    :root {
+      --fs: 7.5pt;
+      --ink: #111827;
+      --muted: #374151;
+      --faint: #6b7280;
+      --accent: #1d4ed8;
+      --rule: #d1d5db;
+    }
+
+    * { box-sizing: border-box; margin: 0; }
+
+    body {
+      font-family: 'Inter', Arial, Helvetica, sans-serif;
+      font-size: var(--fs);
+      line-height: 1.32;
+      color: var(--ink);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ---------- header ---------- */
+    .head { text-align: center; }
+
+    .name {
+      font-size: 19pt;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .role { font-size: 9.6pt; font-weight: 600; color: var(--accent); margin-top: 1px; }
+
+    .contact { margin-top: 3px; font-size: 7.5pt; color: var(--muted); }
+    .contact b { font-weight: 500; color: var(--ink); }
+    /* linha de elegibilidade: menor, para caber sem quebrar */
+    .contact--eligibility { font-size: 7.1pt; }
+
+    /* mesma régua fina das seções, para o cabeçalho não destoar */
+    hr {
+      border: 0;
+      border-top: 1px solid var(--rule);
+      margin: 7px 0 8px;
+    }
+
+    /* ---------- sections ---------- */
+    section { margin-bottom: 6px; }
+    section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      padding-bottom: 2px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 5px;
+    }
+
+    p.summary { color: var(--muted); }
+
+    /* ---------- skills ---------- */
+    .skill { color: var(--muted); margin-bottom: 1.5px; }
+    .skill b { color: var(--ink); font-weight: 600; }
+
+    /* ---------- experience ---------- */
+    .job { margin-bottom: 5px; }
+    .job:last-child { margin-bottom: 0; }
+
+    .job-title { font-size: 9pt; font-weight: 700; }
+
+    .job-meta { color: var(--faint); font-variant-numeric: tabular-nums; }
+    .job-meta b { color: var(--accent); font-weight: 600; }
+
+    ul { margin: 2px 0 0; padding-left: 12px; }
+    li { color: var(--muted); margin-bottom: 0.5px; }
+
+    /* ---------- one-line rows ---------- */
+    .row { color: var(--muted); margin-bottom: 2px; }
+    .row b { color: var(--ink); font-weight: 600; }
+    .row .d { color: var(--faint); font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+
+<body>
+
+  <div class="head">
+    <h1 class="name">Bruna Mello</h1>
+    <p class="role">Desenvolvedora de Software Full Stack</p>
+    <p class="contact">
+      <b>+353 83 088 6348</b> &nbsp;|&nbsp; <b>brunacrespomello@gmail.com</b> &nbsp;|&nbsp;
+      linkedin.com/in/brunacrespomello &nbsp;|&nbsp; github.com/BrunaMello
+    </p>
+    <p class="contact contact--eligibility">
+      <b>Cidadã portuguesa com autorização plena de trabalho na UE e no EEE</b>, sem necessidade de patrocínio
+      &nbsp;|&nbsp; <b>Residente em Valência, Espanha</b> &nbsp;|&nbsp; Disponível para trabalho presencial, híbrido e
+      remoto
+    </p>
+  </div>
+
+  <hr>
+
+  <section>
+    <h2>Perfil Profissional</h2>
+    <p class="summary">
+      Desenvolvedora de software e pesquisadora com mestrado em Tecnologia da Informação, especializada em
+      desenvolvimento backend e full-stack, design de APIs e arquitetura de sistemas com Python, FastAPI e Django.
+      Projeto e construo sistemas escaláveis: APIs RESTful, microsserviços e arquiteturas multi-tenant, além de
+      aplicações web orientadas a dados com processamento em tempo real e pipelines de machine learning. Transito por
+      toda a stack, do design de banco de dados e da implantação em contêineres na nuvem até painéis em React e
+      aplicativos móveis nativos. Minha formação anterior em fisioterapia, somada à de computação, me torna
+      especialmente eficaz em saúde digital e em outros domínios onde o software precisa se encaixar no jeito real de
+      trabalhar dos profissionais.
+    </p>
+  </section>
+
+  <section>
+    <h2>Competências Técnicas</h2>
+    <p class="skill"><b>Backend:</b> Python, FastAPI, Django, Java, Spring, design de APIs REST e RESTful,
+      OpenAPI/Swagger, microsserviços, programação assíncrona, SQLAlchemy ORM, autenticação e autorização com JWT,
+      multi-tenancy, Alembic</p>
+    <p class="skill"><b>Frontend:</b> React, JavaScript, TypeScript, Material-UI, HTML, CSS, Chart.js</p>
+    <p class="skill"><b>Mobile:</b> Aplicativos nativos e multiplataforma para iOS e Android (Swift, React Native,
+      Expo, Flutter, Dart)</p>
+    <p class="skill"><b>Dados e IA:</b> SQL, PostgreSQL, SQLite, NoSQL, Firebase, design e modelagem de bancos de
+      dados, pipelines de dados, Pandas, LangChain, Pydantic-AI, agentes LLM, integração de machine learning</p>
+    <p class="skill"><b>Arquitetura:</b> Design de sistemas, arquitetura de software, arquitetura limpa, princípios
+      SOLID, padrões de projeto, escalabilidade, otimização de desempenho</p>
+    <p class="skill"><b>Testes e entrega:</b> Testes unitários, de integração e ponta a ponta com pytest e Playwright,
+      Agile e Scrum, documentação técnica</p>
+    <p class="skill"><b>Cloud e ferramentas:</b> AWS, Google Cloud (GCP), Docker, Linux, controle de versão com Git,
+      CI/CD com GitHub Actions</p>
+  </section>
+
+  <section>
+    <h2>Experiência Profissional</h2>
+
+    <div class="job">
+      <p class="job-title">Desenvolvedora de Software Full-Stack Freelance</p>
+      <p class="job-meta"><b>Autônoma</b> | Remoto | Janeiro 2018 - Atual</p>
+      <ul>
+        <li>Desenvolvo sistemas backend, APIs e automações em Python, com foco em desempenho, segurança e
+          escalabilidade, além de interfaces web em React e aplicativos móveis para iOS e Android.</li>
+        <li>Conduzo projetos da ideia inicial ao lançamento: desenvolvimentos novos, melhorias em produtos existentes e
+          novas funcionalidades.</li>
+        <li>Entrego projetos para clientes fora do setor de tecnologia, entre eles construção civil, mercado
+          imobiliário, estacionamentos, guinchos e segurança privada, traduzindo processos de negócio existentes em
+          software funcional.</li>
+        <li>Construo bots de atendimento no WhatsApp que respondem dúvidas frequentes, qualificam leads e encaminham
+          os contatos para a equipe certa.</li>
+        <li>Trabalho junto ao cliente para ajustar cada solução aos seus objetivos, prazos e orçamento, escrevendo
+          código limpo e sustentável.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Desenvolvedora de Software e Pesquisadora</p>
+      <p class="job-meta"><b>Trinity College Dublin</b> | Dublin, Irlanda | Fevereiro 2025 - Julho 2026</p>
+      <ul>
+        <li>Participei do Andante Project, uma plataforma de saúde digital que usa o poder motivador da música para
+          aumentar a atividade de caminhada e reduzir o risco de quedas em idosos.</li>
+        <li>Atuei na interseção entre engenharia de software e pesquisa, construindo experiências multiplataforma em
+          Swift, React e Python.</li>
+        <li>Transformei achados de pesquisa em aplicações funcionais e integrei fluxos de dados em tempo real,
+          conectando a pesquisa clínica à tecnologia centrada no paciente.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Analista de Suporte de TI</p>
+      <p class="job-meta"><b>Erin School of English</b> | Dublin, Irlanda | Junho 2023 - Setembro 2024</p>
+      <ul>
+        <li>Atendi usuários internos e externos, resolvi problemas de hardware, software e rede, e gerenciei contas de
+          usuário, permissões e equipamentos da empresa.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Analista de Dados</p>
+      <p class="job-meta"><b>Abraasuamente Ltda</b> | Indaiatuba, Brasil | 2016 - 2018</p>
+      <ul>
+        <li>Analisei grandes volumes de dados para apoiar decisões de negócio, construí e mantive bancos de dados e
+          ferramentas de analytics, e apresentei resultados às lideranças em painéis e relatórios, atuando com equipes
+          multidisciplinares para definir requisitos e garantir a qualidade dos dados.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Experiência anterior</p>
+      <ul>
+        <li>Fisioterapeuta esportiva, Clube Desportivo dos Olivais e Moscavide, Lisboa, Portugal, 2018 - 2020.</li>
+        <li>Diretora-executiva, Mineirinho Motos, Indaiatuba, Brasil, 2009 - 2018.</li>
+        <li>Professora, Governo do Estado de São Paulo, Brasil, 2011 - 2016.</li>
+        <li>Analista de Suporte Técnico, NRE Informática, Brasil, 2005 - 2010.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Formação Acadêmica</h2>
+    <p class="row"><b>Mestrado em Tecnologia da Informação</b>, University of the People <span class="d">|
+        Outubro 2024 - Junho 2026</span></p>
+    <p class="row"><b>Bacharelado em Ciência da Computação</b>, University of the People <span class="d">|
+        Setembro 2018 - Janeiro 2023</span></p>
+    <p class="row"><b>Pós-graduação em Computação Forense e Perícia Digital</b>, Kroton <span class="d">|
+        Janeiro 2024 - Julho 2024</span></p>
+    <p class="row"><b>Pós-graduação em Desenvolvimento de Aplicativos Móveis</b>, Kroton <span class="d">|
+        Junho 2023 - Dezembro 2023</span></p>
+    <p class="row"><b>MBA em Cibersegurança e Crimes Cibernéticos</b>, Kroton <span class="d">| Julho 2023 - Dezembro
+        2023</span></p>
+    <p class="row"><b>Pós-graduação em Banco de Dados, Modelagem e Administração</b>, Claretiano
+      <span class="d">| Janeiro 2020 - Dezembro 2020</span></p>
+  </section>
+
+  <section>
+    <h2>Idiomas</h2>
+    <p class="row">Português (nativo), inglês (proficiência profissional), espanhol (básico)</p>
+  </section>
+
+</body>
+
+</html>

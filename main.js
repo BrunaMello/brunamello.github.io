@@ -18,6 +18,13 @@ const WHATSAPP_MESSAGE = {
 
 const LANGS = ['pt', 'en', 'es'];
 
+/* Currículo por idioma. Os PDFs saem de cv/build.sh. */
+const CV = {
+  pt: 'docs/Bruna-Mello-CV-PT.pdf',
+  en: 'docs/Bruna-Mello-CV.pdf',
+  es: 'docs/Bruna-Mello-CV-ES.pdf'
+};
+
 const META = {
   pt: {
     lang: 'pt-BR',
@@ -67,12 +74,24 @@ function applyLang(lang) {
   });
 
   applyWhatsapp(lang);
+  applyCv(lang);
 
   try {
     localStorage.setItem('lang', lang);
   } catch (e) {
     /* private mode, ignore */
   }
+}
+
+/* Aponta todo [data-cv] para o currículo do idioma que está na tela. */
+function applyCv(lang) {
+  const href = CV[lang];
+  if (!href) return;
+
+  document.querySelectorAll('[data-cv]').forEach((link) => {
+    link.href = href;
+    link.setAttribute('hreflang', META[lang].lang);
+  });
 }
 
 function applyWhatsapp(lang) {
