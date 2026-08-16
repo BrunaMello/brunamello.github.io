@@ -558,6 +558,10 @@ h1, h2, h3 {
 .tag--accent { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); background: var(--accent-soft); }
 
 .project__title { font-size: 1.28rem; }
+.project__title a { color: inherit; text-decoration: none; position: relative; transition: color 0.15s; }
+.project__title a::after { content: " ↗"; opacity: 0; transform: translate(-4px, 0); display: inline-block; transition: opacity 0.15s, transform 0.15s; }
+.project__title a:hover, .project__title a:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.project__title a:hover::after, .project__title a:focus-visible::after { opacity: 1; transform: translate(0, 0); }
 .project--featured .project__title { font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2rem); }
 .project__role { margin-top: 5px; font-size: 0.88rem; color: var(--accent); }
 .project__text { margin-top: 14px; color: var(--muted); font-size: 0.93rem; }
@@ -566,7 +570,7 @@ h1, h2, h3 {
 .project__stack { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
 .project__stack li {
   padding: 4px 11px;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   background: var(--surface-2);
   border: 1px solid var(--border);
   font-size: 0.75rem;
