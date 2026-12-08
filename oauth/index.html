@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application information</title>
+<meta name="robots" content="noindex">
+<style>
+  body { margin: 0 auto; max-width: 40rem; padding: 2.5rem 1.25rem 4rem;
+         font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.5rem; margin: 0 0 .35rem; }
+  h2 { font-size: 1rem; margin: 2rem 0 .4rem; letter-spacing: .04em; text-transform: uppercase; color: #555; }
+  p, li { margin: .5rem 0; }
+  ul { padding-left: 1.2rem; }
+  .lead { color: #444; }
+  hr { border: 0; border-top: 1px solid #e5e5e5; margin: 2.5rem 0; }
+  footer { color: #666; font-size: .875rem; }
+</style>
+</head>
+<body>
+
+<h1>Application information</h1>
+<p class="lead">This page describes a private, single-user application and how it handles data.</p>
+
+<h2>What the application is</h2>
+<p>It is a personal backup script, run by one individual on their own computer. It keeps a local copy of
+that same individual's own Google Drive, so that files remain available if the cloud copy is lost or the
+account becomes inaccessible. It is not distributed, not published in any app store, and has no other
+users.</p>
+
+<h2>What it accesses</h2>
+<ul>
+  <li>Files in the Google Drive account that the owner authorises, using the OAuth scope
+      <code>https://www.googleapis.com/auth/drive</code>.</li>
+  <li>File names, folder structure, sizes and modification dates, to decide which files need copying.</li>
+</ul>
+<p>Nothing outside that account is reachable, and no other person's data is involved.</p>
+
+<h2>What it does not do</h2>
+<ul>
+  <li>It does not collect, store or transmit personal data to any third party.</li>
+  <li>It does not use analytics, tracking, advertising or profiling.</li>
+  <li>It does not read, modify or share files for any purpose other than making the copy.</li>
+  <li>It does not sell or transfer data to anyone.</li>
+</ul>
+
+<h2>Where the data goes</h2>
+<p>Files are copied from the owner's Google Drive to storage that the owner controls. Copies never leave
+that storage, and no copy is sent anywhere else. Removing the copy deletes it locally; the Drive original
+is unaffected.</p>
+
+<h2>Revoking access</h2>
+<p>The owner can revoke the application's access at any time from the Google Account permissions page.
+Once revoked, the application can no longer read or write anything, and no further data is processed.</p>
+
+<h2>Changes</h2>
+<p>If the way the application handles data ever changes, this page is updated before the change takes
+effect.</p>
+
+<hr>
+<footer>This page exists only to document the data handling of the application described above. It
+contains no personal information about anyone.</footer>
+
+</body>
+</html>
